@@ -6,15 +6,15 @@ const SkillsSection = () => {
     },
     {
       category: "Programming",
-      items: ["Python", "JavaScript", "Bash", "PowerShell", "C++", "SQL"]
+      items: ["Python", "HTML", "CSS", "JavaScript", "PowerShell", ]
     },
     {
       category: "Frameworks",
-      items: ["React", "Node.js", "Django", "Flask", "Express", "FastAPI"]
+      items: ["React.js", "Node.js",   "Express", "FastAPI"]
     },
     {
       category: "Security",
-      items: ["OSINT", "Social Engineering", "Cryptography", "Forensics", "Reverse Engineering"]
+      items: ["OSINT", "Social Engineering",  "Forensics", "Reverse Engineering"]
     }
   ];
 

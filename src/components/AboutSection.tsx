@@ -9,16 +9,14 @@ const AboutSection = () => {
             </h2>
             <div className="space-y-6 text-lg text-foreground">
               <p className="leading-relaxed">
-                <span className="text-accent font-mono">$&gt;</span> Passionate cybersecurity enthusiast and developer with expertise in 
-                penetration testing, ethical hacking, and secure application development.
+                <span className="text-accent font-mono">$&gt;</span>I am an Uncommon.org student passionate about building secure, innovative web solutions. 
+            Bridging the gap between development and cybersecurity.
               </p>
               <p className="leading-relaxed">
-                <span className="text-accent font-mono">$&gt;</span> Experienced in various security frameworks, vulnerability assessment, 
-                and building robust defense mechanisms against modern threats.
+                <span className="text-accent font-mono">$&gt;</span> Leveraging my expertise in UI/UX design, digital marketing, and cybersecurity principles, I develop web solutions that balance aesthetic appeal, robust functionality, and secure user experiences to protect both data and user trust.
               </p>
               <p className="leading-relaxed">
-                <span className="text-accent font-mono">$&gt;</span> Always exploring the latest security tools and techniques to stay 
-                ahead in the ever-evolving cybersecurity landscape.
+                <span className="text-accent font-mono">$&gt;</span> When I'm not coding, I actively explore emerging web technologies, contribute to open-source projects, and deepen my understanding of UI/UX design principles to continuously elevate the quality and security of my development work.
               </p>
             </div>
           </div>
@@ -33,15 +31,15 @@ const AboutSection = () => {
               <div className="text-muted-foreground">{`{`}</div>
               <div className="ml-4">
                 <div className="text-accent">"name":</div>
-                <div className="text-primary ml-2">"Security Developer",</div>
+                <div className="text-primary ml-2">"Michael Dendere",</div>
               </div>
               <div className="ml-4">
                 <div className="text-accent">"role":</div>
-                <div className="text-primary ml-2">"Penetration Tester",</div>
+                <div className="text-primary ml-2">"Full Stack Developer & Cybersecurity Enthusiast",</div>
               </div>
               <div className="ml-4">
                 <div className="text-accent">"location":</div>
-                <div className="text-primary ml-2">"Cyberspace",</div>
+                <div className="text-primary ml-2">"Uncommon.Org",</div>
               </div>
               <div className="ml-4">
                 <div className="text-accent">"status":</div>

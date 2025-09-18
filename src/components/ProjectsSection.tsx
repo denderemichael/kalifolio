@@ -1,31 +1,31 @@
 const ProjectsSection = () => {
   const projects = [
     {
-      title: "Network Scanner Pro",
-      type: "Security Tool",
-      description: "Advanced network reconnaissance tool with stealth scanning capabilities and vulnerability detection.",
-      tech: ["Python", "Scapy", "Nmap", "SQLite"],
+      title: "Job Scraper ",
+      type: "Python Script",
+      description: "Python application that scrapes job listings from multiple websites.",
+      tech: ["Python", "BeautifulSoup", "Requests", "Pandas"],
       status: "active"
     },
     {
-      title: "Web App Pentesting Suite",
-      type: "Security Framework", 
-      description: "Comprehensive web application security testing framework with automated vulnerability scanning.",
-      tech: ["JavaScript", "Node.js", "Puppeteer", "OWASP"],
+      title: "Treasure Hunt Game",
+      type: "Python Game", 
+      description: "Interactive web-based treasure hunt game with Python.",
+      tech: ["Python"],
       status: "completed"
     },
     {
-      title: "Encrypted Communication Platform",
-      type: "Secure Application",
-      description: "End-to-end encrypted messaging platform with advanced cryptographic protocols.",
-      tech: ["React", "WebRTC", "AES-256", "RSA"],
-      status: "development"
+      title: "Payslip Generator",
+      type: "Python Script",
+      description: "Python script to generate payslips for employees.",
+      tech: ["Python",  "PDFKit"],
+      status: "completed"
     },
     {
-      title: "Digital Forensics Toolkit",
-      type: "Investigation Tool",
-      description: "Forensic analysis toolkit for digital evidence collection and malware analysis.",
-      tech: ["C++", "Python", "Volatility", "Yara"],
+      title: "AI-Notes_App",
+      type: "AI_Web Application",
+      description: "AI-powered note-taking application with AI Assistant and smart organization.",
+      tech: ["React.js",  "OpenAI API", "Node.js", ],
       status: "completed"
     }
   ];

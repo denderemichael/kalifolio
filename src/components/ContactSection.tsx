@@ -3,26 +3,26 @@ const ContactSection = () => {
     {
       method: "Email",
       command: "sendmail",
-      value: "security@portfolio.dev",
+      value: "denderemichael@gmail.com",
       description: "Professional inquiries and collaboration"
     },
     {
       method: "LinkedIn",
       command: "connect",
-      value: "/in/security-professional",
+      value: "https://www.linkedin.com/in/michael-dendere-a3283a335",
       description: "Professional networking and opportunities"
     },
     {
       method: "GitHub",
       command: "git clone",
-      value: "github.com/security-dev",
+      value: "http://github.com/denderemichael",
       description: "Open source projects and contributions"
     },
     {
-      method: "Twitter",
-      command: "follow",
-      value: "@security_dev",
-      description: "Security insights and industry updates"
+      method: "Phone",
+      command: "call",
+      value: "+263 771 152 151",
+      description: "Reach out for Any questions or collaborations"
     }
   ];
 
